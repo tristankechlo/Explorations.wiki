@@ -1,1 +1,1 @@
-Jungle Temple
+<img src="https://i.ibb.co/tY40Ttq/jungle-temple.png#12" alt="Jungle Temple" width="350">

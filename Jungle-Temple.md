@@ -1,5 +1,5 @@
 
- - added in mod version `1.16.5 - 1.5.0`
+ - added in mod version `1.18.1 - 1.0.0`
  - can be found in all jungle biomes
  - contains some treasures from the long gone architects
 

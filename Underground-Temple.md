@@ -1,5 +1,5 @@
 
- - added in mod version `1.16.5 - 1.5.0`
+ - added in mod version `1.18.1 - 1.0.0`
  - can be found in all overworld biomes
  - large random generated underground structure
  - contains lots of treasures

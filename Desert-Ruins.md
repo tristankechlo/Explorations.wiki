@@ -1,5 +1,5 @@
 
- - added in mod version `1.4`
+ - added in mod version `1.4.0`
  - can be found in all desert biomes
  - can generate in eight different variants
  - might contain some loot

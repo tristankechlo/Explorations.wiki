@@ -4,4 +4,4 @@
  - can generate in eight different variants
  - might contain some loot
 
-<img src="" alt="Desert Ruins" width="400">
+<img src="https://i.ibb.co/wKZ2wnL/desert-ruin.gif" alt="Desert Ruins" width="400">

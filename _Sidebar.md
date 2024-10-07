@@ -8,6 +8,8 @@
   * [Large Oak Tree](https://github.com/tristankechlo/Explorations/wiki/Large-Oak-Tree)
   * [Logs](https://github.com/tristankechlo/Explorations/wiki/Logs)
   * [Desert Ruins](https://github.com/tristankechlo/Explorations/wiki/Desert-Ruins)
+  * [Campsite](https://github.com/tristankechlo/Explorations/wiki/Campsite)
+  * [Statues](https://github.com/tristankechlo/Explorations/wiki/Statues)
 * Features
   * [Large Mushroom](https://github.com/tristankechlo/Explorations/wiki/Large-Mushrooms)
   * [Scarecrows](https://github.com/tristankechlo/Explorations/wiki/Scarecrows)

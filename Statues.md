@@ -1,0 +1,2 @@
+- added in modversion `1.6.0`/`1.6.1`
+- will generate by default in all villages except desert villages
